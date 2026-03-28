@@ -1,0 +1,8 @@
+{
+  "name": "Java Adventure Game",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "onCreateCommand": "mkdir -p out && javac -d out src/Adventure/*.java",
+  "postAttachCommand": {
+    "play": "java -cp out Adventure.HeetMain"
+  }
+}
